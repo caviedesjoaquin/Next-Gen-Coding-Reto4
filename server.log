@@ -1,0 +1,7 @@
+2025-10-31 11:52:30,266 - INFO - Processing request of type ListToolsRequest
+2025-10-31 11:52:32,564 - INFO - Processing request of type CallToolRequest
+2025-10-31 11:52:32,565 - INFO - Fetching stock quote for BIMBOA.MX
+2025-10-31 11:52:33,645 - INFO - Processing request of type ListToolsRequest
+2025-10-31 11:52:37,662 - INFO - Processing request of type CallToolRequest
+2025-10-31 11:52:37,663 - INFO - Fetching time series for BIMBOA.MX with outputsize compact
+2025-10-31 11:52:38,532 - INFO - Processing request of type ListToolsRequest

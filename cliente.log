@@ -1,0 +1,7 @@
+2025-10-31 11:52:29,530 - INFO - Obteniendo herramientas del servidor...
+2025-10-31 11:52:30,477 - INFO - Sending query: ¿Cuál es el precio de las acciones de Grupo Bimbo
+2025-10-31 11:52:31,994 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-31 11:52:35,575 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-31 11:52:35,586 - INFO - Sending query: ¿Cuál es el precio historico diario de los ultimos 5 dias de las acciones de Grupo Bimbo? Utiliza unicamente las herramientas disponibles.
+2025-10-31 11:52:37,102 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-31 11:52:53,085 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
